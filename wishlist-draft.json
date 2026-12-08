@@ -433,7 +433,13 @@
       "variant": "Screenless fitness tracker",
       "url": "https://store.google.com/gb/product/google_fitbit_air?hl=en-GB",
       "priceGBP": 84.99,
-      "priceSource": "https://store.google.com/gb/product/google_fitbit_air?hl=en-GB"
+      "priceSource": "https://store.google.com/gb/product/google_fitbit_air?hl=en-GB",
+      "image": {
+        "file": "google-fitbit-air.webp",
+        "kind": "source",
+        "sourceUrl": "https://media.4rgos.it/i/Argos/8564861_R_Z001A?h=440&qlt=70&w=750",
+        "fit": "contain"
+      }
     },
     {
       "id": "nitecore-edc37",
@@ -739,22 +745,6 @@
         "file": "fox-ranger-fire.webp",
         "kind": "source",
         "sourceUrl": "https://www.biketart.com/cdn/shop/files/fox-ranger-fire-gloves-black-s-1135475020.webp?v=1753101665",
-        "fit": "contain"
-      }
-    },
-    {
-      "id": "mechanix-coldwork-original",
-      "title": "Mechanix ColdWork Original gloves",
-      "category": "Clothing",
-      "variant": "Grey and black, XL",
-      "url": "https://www.gsworkwear.com/products/mechanix-wear-coldwork-original-winter-work-gloves?variant=54398077043073",
-      "priceGBP": 28.79,
-      "notes": "For winter garage workouts. I only want one pair. Either these or the Fox Ranger Fire in XL.",
-      "priceSource": "https://www.gsworkwear.com/products/mechanix-wear-coldwork-original-winter-work-gloves?variant=54398077043073",
-      "image": {
-        "file": "mechanix-coldwork-original.webp",
-        "kind": "source",
-        "sourceUrl": "https://www.gsworkwear.com/cdn/shop/files/lwbmkxfhfsjyydgxnxql.jpg?v=1750150461",
         "fit": "contain"
       }
     },
