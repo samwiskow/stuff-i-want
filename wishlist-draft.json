@@ -427,6 +427,15 @@
       }
     },
     {
+      "id": "google-fitbit-air",
+      "title": "Google Fitbit Air",
+      "category": "Gadgets & everyday carry",
+      "variant": "Screenless fitness tracker",
+      "url": "https://store.google.com/gb/product/google_fitbit_air?hl=en-GB",
+      "priceGBP": 84.99,
+      "priceSource": "https://store.google.com/gb/product/google_fitbit_air?hl=en-GB"
+    },
+    {
       "id": "nitecore-edc37",
       "title": "Nitecore EDC37 torch",
       "category": "Gadgets & everyday carry",
